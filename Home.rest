@@ -1,1 +1,13 @@
+Power Tree with Servo Option
+============================
+
+This site is dedicated to a review of designs of a power tree for a FPGA/Embedded Controller board with optional power for servo or motor controller.
+
+It is recommended the the discussion at `Three Amps At Five Volts <https://github.com/ABridgeTooFar/ThreeAmpsAtFiveVolts/wiki>`__ be read and understood first before continuing. 
+
 [[System Readiness Level]]
+--------------------------
+
+*Reference Design, Some Lagging Interfaces*
+
+    The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use. 
