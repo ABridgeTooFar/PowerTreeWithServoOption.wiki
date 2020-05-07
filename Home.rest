@@ -40,7 +40,7 @@ The following core concepts are prerequisites to discussions in further sections
 #.  [[3-phase Supply Lines|Three Phase Supply Lines]]
 #.  [[Electromagnetic generators and motors]]
 #.  [[Servos]]
-#.  [[Electronics Communications]]
+#.  [[Electronic Communications]]
 
 Theory of Operation
 -------------------
