@@ -20,3 +20,15 @@ The following are measures of success of the designs being discussed:
 *  Able to provide power as required for modern FPGA designs
 *  Power tree has a `wide input voltage, 3A@5V supply <https://github.com/ABridgeTooFar/ThreeAmpsAtFiveVolts/wiki>`__ as its root
 *  The design supports applications for servos and/or motor controllers based on +/- 12-V rails
+
+http://www.ti.com/lit/ug/tidued0/tidued0.pdf?ts=1588856261114
+
+
+Validation
+----------
+
+The following list shows a number of readily available reference designs supplied by various power electronics manufacturers:
+
+#. [[TIDA-010009]]
+
+This `reference design from Texas Instruments <https://www.ti.com/tool/TIDA-010009>`_ is designed for compact, efficient control of servos and variable speed AC/DC drives from a single 24-V supply line.
