@@ -21,8 +21,35 @@ The following are measures of success of the designs being discussed:
 *  Power tree has a `wide input voltage, 3A@5V supply <https://github.com/ABridgeTooFar/ThreeAmpsAtFiveVolts/wiki>`__ as its root
 *  The design supports applications for servos and/or motor controllers based on +/- 12-V rails
 
-http://www.ti.com/lit/ug/tidued0/tidued0.pdf?ts=1588856261114
+Block Diagram
+-------------
 
+The block diagram of the system involves the following components:
+
+#.  [[Power Supply Module]]
+#.  [[Control Module]]
+#.  [[Power Stage Module]]
+#.  [[Position Feedback Module]]
+#.  [[User Interface and Communications]]
+
+Core Concepts
+-------------
+
+The following core concepts are prerequisites to discussions in further sections:
+
+#.  [[3-phase Supply Lines|Three Phase Supply Lines]]
+#.  [[Electromagnetic generators and motors]]
+#.  [[Servos]]
+#.  [[Electronics Communications]]
+
+Theory of Operation
+-------------------
+
+The following sections outline the theory of operation behind the core components of the design:
+
+#.  [[Power supply Sequencing]]
+#.  [[Electromechanical Power]]
+#.  [[Mechanical Overloads]]
 
 Validation
 ----------
